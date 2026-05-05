@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Studio</title>
+  <link rel="stylesheet" href="mystyle.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Space+Mono:wght@400;700&family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=ZCOOL+XiaoWei&family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="layout">
+
+    <div class="bg-square"></div>
+
+    <div class="orange-circle"></div>
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+      
+
+      <!-- Name block -->
+      <div class="artist-name-block">
+        <div class="star-row">★ ★ ★</div>
+        <div class="artist-name">now listening to...</div>
+        <audio controls>
+           <source src="bloodorange.mp3">
+        </audio>
+      </div>
+
+      <!-- About bio -->
+      <div class="about-block">
+        <div class="about-header">ABOUT THE ARTIST</div>
+        <p class="bio-text">
+        I’m an artist, engineer, and all-around creative who is constantly 
+        curating inspiration from the world around me. 
+        Interested in technology that can be used to 
+        create immersive spaces that promote human connections and the natural world.</p>
+        <p class="bio-text">
+          In my free time I enjoy working with my hands, 
+          whether that’s crocheting, painting, or building fun things. 
+          Always open to collaborating or simply just having a conversation, so feel free to reach out!! 
+        </p>
+      </div>
+
+      <!-- Skills chips -->
+      <div class="skills-block">
+        <div class="skill-chip">Digital Media</div>
+        <div class="skill-chip yellow">Web Design</div>
+        <div class="skill-chip">Marketing</div>
+        <div class="skill-chip yellow">Fabrications</div>
+        <div class="skill-chip">A/V</div>
+      </div>
+
+      <!-- Decorative circle in sidebar -->
+      <div class="sidebar-circle-deco"></div>
+
+      <!-- Spacer pushes contact to bottom -->
+      <div class="sidebar-spacer"></div>
+
+      <!-- CONTACT -->
+      <div class="contact-block">
+
+        <div class="contact-header">
+          CONTACT 
+        </div>
+
+        <div class="contact-line">
+          <span class="contact-icon">◈</span>
+          <span>cee.cee.lou.627@gmail.com</span>
+        </div>
+
+        <div class="contact-line">
+          <span class="contact-icon"> > </span>
+          <span><a href=https://www.instagram.com/carolin33_lou/>instagram</a></span>
+        </div>
+
+        <div class="contact-line">
+          <span class="contact-icon"> > </span>
+          <span><a href=https://drive.google.com/file/d/1R_ln2ZZ_RQEbLOxvWateo1ll98NOFDZ0/view> Resume</a></span>
+        </div>
+  
+        
+        <div class="contact-line">
+          <span class="contact-icon"> > </span>
+          <span><a href=https://www.linkedin.com/in/caroline-lou-1934a52a5/> LinkedIn</a></span>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <header class="site-header">
+        <img src="pics/header.png" alt="Header"  class="header-img">
+      </header>
+     
+
+      <!-- Headline-->
+      <div class="headline-text">
+        
+        <h2 class="headline">娄<br/>抿<br/>萱</h2>
+      
+      </div>
+
+      <!-- Four buttons -->
+      <div class="nav-grid">
+
+        <a href="#" class="nav-card art" data-label="01">
+          <img src="pics/mango.png" alt="Art" class="card-img">
+        </a>
+
+       <a href="#" class="nav-card art" data-label="02">
+          <img src="pics/persimmon.png" alt="Art" class="card-img">
+        </a>
+
+        <a href="#" class="nav-card tech" data-label="03">
+          <img src="pics/kiwi.png" alt="Art" class="card-img">
+        </a>
+
+        <a href="#" class="nav-card tech" data-label="04">
+          <img src="pics/guava.png" alt="Art" class="card-img">
+        </a>
+
+      </div>
+
+    </main>
+  </div>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
